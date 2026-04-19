@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reyes López · Psicóloga en Madrid</title>
+<meta name="description" content="Consulta de psicología en Madrid. Terapia cognitivo-conductual para adultos, familias, mayores y niños. Reserva tu sesión online." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="#inicio" class="brand">
+      <span class="brand-mark">R</span>
+      <span class="brand-name">Reyes López <em>· Psicóloga</em></span>
+    </a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#reservar">Reservar</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a href="#reservar" class="btn btn-primary btn-sm">Reserva tu sesión</a>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Psicología clínica · Madrid</p>
+        <h1>Acompañarte para que vuelvas a sentirte tú.</h1>
+        <p class="lead">
+          Terapia cognitivo-conductual con enfoque integrador para adultos,
+          familias, personas mayores y niños. Sesiones presenciales en Madrid
+          y online en toda España.
+        </p>
+        <div class="hero-cta">
+          <a href="#reservar" class="btn btn-primary">Reservar sesión</a>
+          <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+        </div>
+        <ul class="hero-points">
+          <li>+20 años de experiencia clínica</li>
+          <li>Primera consulta de valoración</li>
+          <li>Pago seguro online</li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <div class="hero-photo" aria-hidden="true"></div>
+        <div class="hero-badge">
+          <strong>Colegiada</strong>
+          <span>Col. Of. Psicólogos de Madrid</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="section">
+    <div class="container two-col">
+      <div>
+        <p class="eyebrow">Sobre mí</p>
+        <h2>Reyes López Castaño</h2>
+        <p>
+          Psicóloga sanitaria con más de 20 años de práctica clínica.
+          Mi trabajo se ha desarrollado en consulta privada, centros de día
+          y residencias de mayores, donde he atendido a personas en todas
+          las etapas de la vida: desde niños de 3 años en talleres de yoga
+          y <em>mindfulness</em>, hasta personas mayores en situación de
+          aislamiento o deterioro cognitivo.
+        </p>
+        <p>
+          Trabajo desde un enfoque <strong>cognitivo-conductual</strong>,
+          integrando técnicas de relajación, estimulación cognitiva e
+          inteligencia emocional para ofrecer una ayuda holística adaptada
+          a cada persona.
+        </p>
+      </div>
+      <ul class="creds">
+        <li><strong>Colegiada</strong> Colegio Oficial de Psicólogos de Madrid</li>
+        <li><strong>Experiencia</strong> Ayuntamiento de Madrid · Ballesol · ILUNION Vida Senior · Grupo Eulen</li>
+        <li><strong>Formación</strong> Terapia cognitivo-conductual · Yoga y mindfulness para niños · Estimulación cognitiva</li>
+        <li><strong>Idiomas</strong> Español</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="servicios" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow center">Servicios</p>
+      <h2 class="center">Tipos de sesión</h2>
+      <p class="center muted">Elige el formato que mejor encaje contigo. Todas las sesiones se pueden hacer presenciales en Madrid u online por videollamada.</p>
+
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section id="reservar" class="section">
+    <div class="container">
+      <p class="eyebrow center">Reserva</p>
+      <h2 class="center">Reserva tu sesión en 3 pasos</h2>
+
+      <div class="booking">
+        <ol class="steps">
+          <li class="step active" data-step="1"><span>1</span> Sesión</li>
+          <li class="step" data-step="2"><span>2</span> Fecha y hora</li>
+          <li class="step" data-step="3"><span>3</span> Datos y pago</li>
+        </ol>
+
+        <!-- Paso 1 -->
+        <div class="step-panel" data-panel="1">
+          <h3>1. Elige el tipo de sesión</h3>
+          <div class="session-options" id="session-options"></div>
+          <div class="modality">
+            <label><input type="radio" name="modality" value="presencial" checked /> Presencial (Madrid)</label>
+            <label><input type="radio" name="modality" value="online" /> Online (videollamada)</label>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary" data-next="2">Continuar</button>
+          </div>
+        </div>
+
+        <!-- Paso 2 -->
+        <div class="step-panel hidden" data-panel="2">
+          <h3>2. Elige fecha y hora</h3>
+          <div class="calendar">
+            <div class="cal-header">
+              <button class="cal-nav" id="cal-prev" aria-label="Mes anterior">‹</button>
+              <h4 id="cal-title"></h4>
+              <button class="cal-nav" id="cal-next" aria-label="Mes siguiente">›</button>
+            </div>
+            <div class="cal-weekdays">
+              <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+            </div>
+            <div class="cal-days" id="cal-days"></div>
+          </div>
+          <div class="slots">
+            <h4>Horarios disponibles <span id="slot-date" class="muted"></span></h4>
+            <div class="slot-grid" id="slot-grid">
+              <p class="muted">Selecciona un día en el calendario.</p>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn btn-ghost" data-prev="1">Atrás</button>
+            <button class="btn btn-primary" data-next="3" id="to-step-3" disabled>Continuar</button>
+          </div>
+        </div>
+
+        <!-- Paso 3 -->
+        <div class="step-panel hidden" data-panel="3">
+          <h3>3. Tus datos</h3>
+          <form id="booking-form" class="form-grid" novalidate>
+            <label>Nombre completo
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>Email
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label>Teléfono
+              <input type="tel" name="phone" required autocomplete="tel" />
+            </label>
+            <label>¿Es tu primera sesión con Reyes?
+              <select name="first_time" required>
+                <option value="">Selecciona…</option>
+                <option value="si">Sí, es mi primera vez</option>
+                <option value="no">No, ya he venido antes</option>
+              </select>
+            </label>
+            <label class="full">Mensaje (opcional)
+              <textarea name="notes" rows="3" placeholder="Cuéntame brevemente qué te trae a consulta."></textarea>
+            </label>
+            <label class="full checkbox">
+              <input type="checkbox" name="consent" required />
+              He leído y acepto la <a href="#">política de privacidad</a> y el tratamiento de mis datos para gestionar la cita.
+            </label>
+          </form>
+
+          <div class="summary" id="summary"></div>
+
+          <div class="actions">
+            <button class="btn btn-ghost" data-prev="2">Atrás</button>
+            <button class="btn btn-primary" id="checkout-btn">Pagar y confirmar reserva</button>
+          </div>
+          <p class="muted small">Pago seguro procesado por Stripe. Recibirás un email con la confirmación y el enlace de la sesión.</p>
+        </div>
+
+        <!-- Confirmación -->
+        <div class="step-panel hidden" data-panel="done">
+          <div class="done">
+            <div class="done-icon">✓</div>
+            <h3>¡Reserva confirmada!</h3>
+            <p>Te he enviado un correo a <strong id="done-email"></strong> con todos los detalles de tu sesión.</p>
+            <div class="summary" id="done-summary"></div>
+            <a href="#inicio" class="btn btn-ghost">Volver al inicio</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section section-alt">
+    <div class="container two-col">
+      <div>
+        <p class="eyebrow">Contacto</p>
+        <h2>¿Tienes dudas antes de reservar?</h2>
+        <p>Escríbeme y te responderé personalmente en menos de 24 horas laborables.</p>
+        <ul class="contact-list">
+          <li><strong>Email</strong> <a href="mailto:hola@reyeslopez.es">hola@reyeslopez.es</a></li>
+          <li><strong>Teléfono</strong> <a href="tel:+34600000000">+34 600 000 000</a></li>
+          <li><strong>Consulta</strong> Calle ejemplo 00, 28001 Madrid</li>
+          <li><strong>Horario</strong> L-V · 9:00 - 14:00 y 16:00 - 20:00</li>
+        </ul>
+      </div>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Gracias, te responderé pronto.');">
+        <label>Nombre <input type="text" required /></label>
+        <label>Email <input type="email" required /></label>
+        <label>Mensaje <textarea rows="4" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <span>© <span id="year"></span> Reyes López Castaño · Psicóloga colegiada</span>
+    <span><a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
